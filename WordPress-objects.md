@@ -14,7 +14,7 @@ You can implement and overwrite all classes with your own [custom objects](https
 
 Because we can’t initialize a PHP class that has a minus within it’s name, we have to sanitize the class names:
 
-* non-alpha and non-numeric characters become underscores _.
+* non-alpha and non-numeric characters become underscores `_`.
 * String to lowercase is require by WordPress post-type [naming convention](https://developer.wordpress.org/reference/functions/register_post_type/#parameters).
 * Minus `-` becomes underscores `_`.
 
