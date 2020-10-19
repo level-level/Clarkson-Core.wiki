@@ -50,7 +50,7 @@ class ll_company_category extends Clarkson_Term {
 
 Which will result in some magic so that when you want to retrieve all terms via `$company->get_terms('ll-company-category')` an array of terms based on the class `ll_company_category` will be returned:
 ````
-$company             = new ll_company( $post );
+$company            = new ll_company( $post );
 $company_categories = $company->get_terms('ll-company-category');
 ````
 
