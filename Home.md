@@ -1,8 +1,8 @@
 ## What is Clarkson Core?
 Clarkson Core is an plugin that enables you to use the Twig templating engine inside your Theme and Plugins. It also delivers base classes for the WordPress data types which encourage you to write more Object-Orientated code. This results in cleaner code and a better workflow.
 
-## What is Twig and why we use it?
-Twig is a (HTML) templating engine that makes it easier for both front-end and back-end developers to work on your project. It helps you separate logic from templates files and allows you to write modular, more efficient and easier to maintain code. Clarkson is build so that the default WordPress Theming hierarchy is respected. If you want to see an basis example of a theme with Twig, then view our starter theme Clarkson Theme. Just like Rails, Drupal, Laravel and other platforms do.
+## What is Twig and why do we use it?
+Twig is a (HTML) templating engine that makes it easier for both front-end and back-end developers to work on your project. It helps you separate logic from template files and allows you to write modular, more efficient and easier to maintain code. Clarkson is build so that the default WordPress Theming hierarchy is respected. Just like Rails, Drupal, Laravel and other platforms do.
 
 Here is an example of a Twig file used in Clarkson Theme.
 
