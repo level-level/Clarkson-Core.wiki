@@ -1,5 +1,3 @@
-# Twig Templating
-
 ## Template Hierarchy
 
 Uses the [internal Template Hierarchy](https://developer.wordpress.org/themes/basics/template-hierarchy/) so `index.php` will become `index.twig` or `archive-company.php` will become  `archive-company.twig`, and still have all Posts or Custom Post Types available in `objects` variable a.k.a. “all the posts from The Loop”.
