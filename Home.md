@@ -51,4 +51,4 @@ The Clarkson way
 The combination of loading the WordPress objects and removing the need of duplicating .php (Timber) left use with building Clarkson. We also wanted that all the post that were available in The Loop became one global variable which led us to the objects variable within the Twig templates. There was also no need for any fancy new routing logic because there already are alternatives for that like HM Rewrite.
 
 ## Easy installation
-Can be installed via Composer or a zip download.
+Can be installed via [Composer](https://level-level.github.io/Clarkson-Core/phpdoc/guide/getting-started/installation.html)
